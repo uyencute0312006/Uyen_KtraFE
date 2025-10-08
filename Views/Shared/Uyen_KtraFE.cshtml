@@ -1,0 +1,615 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="~/Content/site.css" />
+    <link rel="stylesheet" href="~/thumuc/StyleSheet1.css" />
+    <style>
+          
+
+
+        /* RESET CƠ BẢN */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #e3e6e6;
+            color: #111;
+        }
+
+        /* ===== THANH MENU ===== */
+        /* ==== THANH MENU ==== */
+        #menu {
+            background-color: #131921;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            gap: 15px;
+        }
+
+            /* Logo Amazon */
+            #menu .fab {
+                font-size: 28px;
+                font-weight: bold;
+                color: #ff9900;
+            }
+
+            /* ==== THANH SEARCH ==== */
+            #menu .search {
+                display: flex;
+                flex: 1;
+                max-width: 800px; /* cho dài ra giữa */
+                background-color: white;
+                border-radius: 5px;
+                overflow: hidden;
+                height: 40px;
+                margin: 0 20px;
+            }
+
+            #menu input[type="search"] {
+                flex: 1;
+                padding: 0 15px;
+                border: none;
+                outline: none;
+                font-size: 15px;
+            }
+
+        .search {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            width: 800px; /* ✅ chỉnh độ dài thanh search ở đây */
+            height: 40px;
+            margin: 0 auto; /* canh giữa toàn thanh */
+        }
+
+            .search input {
+                flex: 1;
+                height: 100%;
+                border: none;
+                outline: none;
+                padding: 0 15px;
+                font-size: 15px;
+            }
+
+            .search .nut {
+                height: 100%;
+            }
+
+                .search .nut button {
+                    height: 100%;
+                    width: 60px;
+                    background-color: #febd69;
+                    color: #111;
+                    border: none;
+                    font-weight: bold;
+                    font-size: 16px;
+                    cursor: pointer;
+                    transition: background-color 0.2s;
+                    border-left: 1px solid #ddd;
+                }
+
+                    .search .nut button:hover {
+                        background-color: #f3a847;
+                    }
+
+
+            /* ==== MENU PHẢI ==== */
+            #menu ul {
+                list-style: none;
+                display: flex;
+                align-items: center;
+                gap: 25px;
+                margin: 0;
+            }
+
+                #menu ul li {
+                    cursor: pointer;
+                    font-size: 14px;
+                }
+
+                    #menu ul li:hover {
+                        color: #febd69;
+                    }
+
+
+        /* ===== BANNER CHÍNH ===== */
+        #banner {
+            background: linear-gradient(90deg, #c9d6ff, #e2e2e2);
+            padding: 30px 0;
+            text-align: center;
+        }
+
+            #banner .both {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 60px;
+            }
+
+                #banner .both img {
+                    max-width: 400px;
+                    border-radius: 10px;
+                }
+
+        /* ----------- BỐ CỤC CHUNG ---------- */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f3f3;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ----------- MY-CONTAINER ---------- */
+        .my-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 20px 60px;
+        }
+
+            /* Mỗi phần con trong my-container */
+            .my-container > div {
+                background: #fff;
+                border-radius: 8px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+                flex: 1;
+                text-align: center;
+                padding: 15px;
+            }
+
+            .my-container h3 {
+                margin-bottom: 10px;
+                font-size: 18px;
+                color: #111;
+            }
+
+            .my-container p {
+                margin-top: 8px;
+                font-size: 14px;
+            }
+
+            /* Ảnh nằm giữa */
+            .my-container img {
+                display: block;
+                margin: 0 auto;
+                max-width: 100%;
+                border-radius: 6px;
+            }
+
+        /* ----------- MEO (4 ảnh con) ---------- */
+        .meo .imeo {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .meo .imggg {
+            background-color: #fafafa;
+            border-radius: 8px;
+            padding: 10px;
+            transition: transform 0.2s;
+        }
+
+            .meo .imggg:hover {
+                transform: scale(1.03);
+            }
+
+        /* ----------- CONTENT ---------- */
+        #content {
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch; /* ✅ Ép các khối cao bằng nhau */
+            gap: 20px;
+            padding: 40px 60px;
+        }
+
+            /* ----------- MỖI KHỐI CON TRONG CONTENT ---------- */
+            #content > div {
+                background: #fff;
+                border-radius: 10px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+                flex: 1 1 0; /* ✅ Mỗi khối chiếm đều nhau */
+                text-align: center;
+                padding: 15px;
+                min-height: 320px; /* ✅ Ép chiều cao tối thiểu bằng nhau */
+                display: flex;
+                flex-direction: column; /* để h3, img, p xếp dọc */
+                justify-content: flex-start;
+            }
+
+            /* ----------- ĐẢM BẢO HÌNH ẢNH CĂN GIỮA ---------- */
+            #content img {
+                display: block;
+                margin: 0 auto;
+                max-width: 100%;
+                border-radius: 8px;
+
+            }
+        .content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            width: 90%;
+            margin: 30px auto;
+            background: none;
+        }
+
+            /* Mỗi mục trong content */
+            .content > div {
+                background-color: #fff;
+                border-radius: 12px;
+                text-align: center;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
+            }
+
+                .content > div:hover {
+                    transform: translateY(-5px);
+                    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+                }
+
+            /* Ảnh trong các ô */
+            .content img {
+                width: 100%;
+                height: 150px;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+
+            /* Tựa đề (thẻ h) */
+            .content h3 {
+                margin-top: 10px;
+                font-size: 18px;
+                color: #111;
+            }
+
+            /* Đoạn mô tả (thẻ p) */
+            .content p {
+                font-size: 14px;
+                color: #007185;
+                margin-top: 8px;
+                text-decoration: none;
+            }
+
+            /* Xóa gạch chân link */
+            .content a {
+                text-decoration: none;
+            }
+
+        /* Xóa dư trắng toàn trang */
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color: #e3e6e6;
+        }
+
+        footer {
+            background: #232f3e;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin: 0;
+        }
+
+        /* ----------- DODUNG ---------- */
+        .baoquat {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+            .baoquat .hinh {
+                background: #fafafa;
+                padding: 10px;
+                text-align: center;
+                border-radius: 8px;
+                transition: transform 0.2s;
+            }
+
+                .baoquat .hinh:hover {
+                    transform: scale(1.03);
+                }
+
+        /* ----------- IMGER ---------- */
+        .imm {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+            .imm .imgg {
+                background: #fafafa;
+                padding: 10px;
+                text-align: center;
+                border-radius: 8px;
+                transition: transform 0.2s;
+            }
+
+                .imm .imgg:hover {
+                    transform: scale(1.03);
+                }
+
+        /* ----------- HELLO & BUT ---------- */
+        .hello, .but {
+            text-align: center;
+        }
+
+            .hello img, .but img {
+                max-width: 100%;
+                border-radius: 6px;
+            }
+
+            .hello h3, .but h3 {
+                margin-bottom: 10px;
+                font-size: 18px;
+            }
+
+            .hello p, .but p {
+                margin-top: 8px;
+                font-size: 14px;
+            }
+        a {
+            text-decoration: none;
+            color: #007185; /* Màu xanh nhẹ kiểu Amazon */
+            transition: color 0.2s;
+        }
+
+            a:hover {
+                text-decoration: underline; /* underline nhẹ khi hover */
+                color: #c7511f; /* Đổi sang cam khi hover */
+
+            }
+
+
+    </style>
+
+</head>
+<body>
+    <div id="top">
+        <div id="menu">
+            <div class="fab fa-amazon">amazon</div>
+            <div class="search">
+                <input type="search" placeholder="">
+                <div class="nut">  <button>Go</button></div>
+            </div>
+            <ul>
+                <li>Your Account</li>
+                <li>Help</li>
+                <li>Card</li>
+            </ul>
+        </div>
+        <div id="banner">
+            <div class="container">
+                <div class="both">
+                    <div class="accordion">
+                        <h3>Shop Amazon Devices with Alexa</h3>
+                        <img src="~/anh/thumbnail.png" alt="logo" class="logo" />
+                    </div>
+                    <div class="accordion">
+                        <img src="~/anh/5d8565f4-df31-47df-9b4b-83b9ce40cea3.png" />
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="my-container">
+                <div class="video">
+                    <h3>Prime Video</h3>
+
+                    <a href="https://www.amazon.com/gp/video/servicerestricted">
+
+                        <img src="~/anh/Ảnh chụp màn hình 2025-10-08 014437.png" />
+                        <p>Try 30 days for free</p>
+                    </a>
+                </div>
+
+
+                <div class="meo">
+                    <h3>Customers' most-loved</h3>
+                    <div class="imeo">
+                        <div class="imggg">
+                            <a href="https://tinyurl.com/rx7d9725" target="_blank">
+                                <img src="~/anh/Ảnh chụp màn hình 2025-10-08 111806.png" alt="Women's fashion" />
+                                <p>Women's fashion</p>
+                            </a>
+                        </div>
+
+                        <div class="imggg">
+                            <a href="https://tinyurl.com/y538kr7p" target="_blank">
+                                <img src="~/anh/Ảnh chụp màn hình 2025-10-08 111815.png" alt="Men's fashion" />
+                                <p>Men's fashion</p>
+                            </a>
+                        </div>
+
+                        <div class="imggg">
+                            <a href="https://tinyurl.com/5hfmbpvp" target="_blank">
+                                <img src="~/anh/Ảnh chụp màn hình 2025-10-08 111824.png" alt="Beauty" />
+                                <p>Beauty</p>
+                            </a>
+                        </div>
+
+                        <div class="imggg">
+                            <a href="https://tinyurl.com/2atscuy5" target="_blank">
+                                <img src="~/anh/Ảnh chụp màn hình 2025-10-08 111833.png" alt="Home" />
+                                <p>Home</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class=" muc">
+                    <h3>Best Sellers in Outlet</h3>
+
+                    <a href="https://tinyurl.com/bcnrc6fv">
+                        <p>Shop now</p>
+                        <img src="~/anh/Ảnh chụp màn hình 2025-10-08 101027.png" />
+                    </a>
+                </div>
+
+
+
+
+
+                <div class="toy">
+                    <h3>Amazon Exclusive toys</h3>
+
+                    <a href="https://tinyurl.com/y46z9ts9">
+                        <img src="~/anh/Ảnh chụp màn hình 2025-10-08 024652.png" />
+                        <p>See more</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="content">
+        <div class="hello">
+            <h3> Get your game on </h3>
+
+            <div class="accordion">
+                <a href="https://tinyurl.com/5n7yycs8" target="_blank">
+                    <img src="~/anh/1.jpg" />
+                    <p>Gaming shop</p>
+                </a>
+            </div>
+
+        </div>
+        <div class="dodung">
+            <h3> Shop Fasion for less</h3>
+            <div class="baoquat">
+                <div class="hinh">
+                    <a href="https://tinyurl.com/7v7cpraz" target="_blank">
+                        <img src="~/anh/DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg" alt="ấn vào đây" />
+                        <p>Jean under $50</p>
+                    </a>
+                </div>
+                <div class="hinh">
+                    <a href="https://tinyurl.com/yj2zt78t" target="_blank">
+                        <img src="~/anh/DQC_APR_TBYB_W_DRESSES_1x._SY116_CB623353881_.jpg" alt="Dresses under $40" />
+                        <p>Dresses under $40</p>
+                    </a>
+                </div>
+
+                <div class="hinh">
+                    <a href="https://tinyurl.com/443cubaw" target="_blank">
+                        <img src="~/anh/DQC_APR_TBYB_W_SHOES_1x._SY116_CB624172947_.jpg" alt="Shoes under $50" />
+                        <p>Shoes under $50</p>
+                    </a>
+                </div>
+
+                <div class="hinh">
+                    <a href="https://tinyurl.com/3rhsb9ma" target="_blank">
+                        <img src="~/anh/DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg" alt="Tops under $20" />
+                        <p>Tops under $20</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="imger">
+            <h3>Refresh your space</h3>
+            <div class="imm">
+                <div class="imgg">
+                    <a href="https://tinyurl.com/nnpa9cae" target="_blank">
+                        <img src="~/anh/Dining.jpg" alt="Dining" />
+                        <p>Dining</p>
+                    </a>
+                </div>
+
+                <div class="imgg">
+                    <a href="https://tinyurl.com/yvhrams3" target="_blank">
+                        <img src="~/anh/Home.jpg" alt="Home" />
+                        <p>Home</p>
+                    </a>
+                </div>
+
+                <div class="imgg">
+                    <a href="https://tinyurl.com/4mf683p4" target="_blank">
+                        <img src="~/anh/Kitchen.jpg" alt="Kitchen" />
+                        <p>Kitchen</p>
+                    </a>
+                </div>
+
+                <div class="imgg">
+                    <a href="https://tinyurl.com/dnpspx6f" target="_blank">
+                        <img src="~/anh/Health and Beaty.jpg" alt="Health and Beauty" />
+                        <p>Health and Beauty</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class=" but">
+            <h3>Top Sellers in Toys for you</h3>
+
+            <a href="https://tinyurl.com/25pxvpbv">
+                <img src="~/anh/81JbRuzI4qL._AC_SY200_.jpg" />
+                <p>Click here</p>
+            </a>
+        </div>
+        
+
+
+
+
+
+        @RenderBody()
+
+
+    </div>
+    <div id="footer">
+        <div class="footer-top">
+            <div class="footer-column">
+                <h4>Amazon Music</h4>
+                <p>Stream millions of songs</p>
+            </div>
+            <div class="footer-column">
+                <h4>Amazon Ads</h4>
+                <p>Reach customers wherever they spend their time</p>
+            </div>
+            <div class="footer-column">
+                <h4>Sell on Amazon</h4>
+                <p>Start a selling account</p>
+            </div>
+            <div class="footer-column">
+                <h4>Amazon Business</h4>
+                <p>Everything for your business</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                Conditions of Use | Privacy Notice | Interest-Based Ads<br>
+                © 1996–2025, Amazon.com, Inc. or its affiliates
+            </p>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div>
+
+    </div>
+</body>
+</html>
